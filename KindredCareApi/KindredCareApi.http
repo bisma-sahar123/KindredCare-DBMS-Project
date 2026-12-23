@@ -1,0 +1,11 @@
+@KindredCareApi_HostAddress = http://localhost:5055
+
+GET {{KindredCareApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{KindredCareApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
